@@ -8,12 +8,12 @@ class A extends Thread {
         for (int i = 0; i < 10 ; i++) {
             System.out.println("Thread 1");
 
-            try {
-                Thread.sleep(5);
-            }
-            catch(InterruptedException e) {
-                e.getMessage();
-            }
+            // try {
+            //     Thread.sleep(2);
+            // }
+            // catch(InterruptedException e) {
+            //     e.getMessage();
+            // }
         }
     }
 }
@@ -26,12 +26,12 @@ class B extends Thread {
             System.out.println("Thread 2");
         }
 
-        try {
-                Thread.sleep(5);
-            }
-        catch(InterruptedException e) {
-                e.getMessage();
-            }
+        // try {
+        //         Thread.sleep(2);
+        //     }
+        // catch(InterruptedException e) {
+        //         e.getMessage();
+        //     }
     } 
 }
 
@@ -44,12 +44,12 @@ public class ThreadClass {
         B obj2 = new B();
 
         obj1.start();
-        try {
-                Thread.sleep(2);
-            }
-            catch(InterruptedException e) {
-                e.getMessage();
-            }
+        // try {
+        //         Thread.sleep(2);
+        //     }
+        //     catch(InterruptedException e) {
+        //         e.getMessage();
+        //     }
         obj2.start();
     }
 }
