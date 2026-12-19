@@ -1,4 +1,4 @@
-package Self_Learning.FileHandling;
+package FileHandling;
 
 import java.io.FileWriter;
 import java.io.IOException;
