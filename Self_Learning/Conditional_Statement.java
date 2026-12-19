@@ -1,4 +1,4 @@
-package Self_Learning;
+
 import java.util.Scanner;
 
 public class Conditional_Statement {

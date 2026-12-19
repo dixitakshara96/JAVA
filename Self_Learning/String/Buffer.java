@@ -1,5 +1,6 @@
 package String;
 
+
 public class Buffer {
 
     public static void main(String[] args) {
@@ -20,5 +21,6 @@ public class Buffer {
         sb.ensureCapacity(7);
 
         System.out.println(sb);
+        System.out.println(str);
     }
 }

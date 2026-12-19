@@ -1,4 +1,4 @@
-package Self_Learning.String;
+package String;
 
 public class BackspaceStringCompare {
     
