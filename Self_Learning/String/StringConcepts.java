@@ -23,8 +23,5 @@ public class StringConcepts {
         System.out.println(str1.equals(name)); // checks content case-sensitive
         System.out.println(str1.equalsIgnoreCase(name)); // checks content not case-sensitive
         System.out.println(str1.compareTo(name)); // checks ASCII or lexicographical values
-
-
-
     }
 }
