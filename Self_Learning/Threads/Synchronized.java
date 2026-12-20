@@ -1,5 +1,5 @@
 // Yeh package batata hai ki yeh class Self_Learning ke Threads package ke andar hai.
-package Self_Learning.Threads;
+package Threads;
 
 // Counter class shared counter ki value ko store aur update karne ke liye banayi gayi hai.
 class Counter {

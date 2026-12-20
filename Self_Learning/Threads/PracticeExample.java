@@ -1,4 +1,4 @@
-package Self_Learning.Threads;
+package Threads;
 
 // interface loosely coupled concept : flexibility
 interface Transaction {

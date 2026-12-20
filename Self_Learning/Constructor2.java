@@ -1,4 +1,3 @@
-package Self_Learning;
 
 public class Constructor2 {
 

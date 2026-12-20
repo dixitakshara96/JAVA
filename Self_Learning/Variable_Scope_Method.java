@@ -1,4 +1,4 @@
-package Self_Learning;
+
 
 public class Variable_Scope_Method {
     

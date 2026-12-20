@@ -1,4 +1,4 @@
-package Day06;
+
 
 public class Pattern_Generator_4 {
 

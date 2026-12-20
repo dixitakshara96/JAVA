@@ -13,9 +13,9 @@ public class Case_3 {
         }
         // here is the issue 😁 
         
-        catch (ArithmeticException e) {
-            System.out.println("Arithmetic");
-        }
+        // catch (ArithmeticException e) {
+        //     System.out.println("Arithmetic");
+        // }
     }
     
 }

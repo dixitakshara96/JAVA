@@ -1,4 +1,4 @@
-package Self_Learning.Methods;
+package Methods;
 import java.util.Arrays;
 import java.util.Scanner;
 

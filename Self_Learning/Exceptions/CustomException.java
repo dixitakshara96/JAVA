@@ -1,4 +1,4 @@
-package Self_Learning.Exceptions;
+package Exceptions;
 
 class MyException extends Exception {
 

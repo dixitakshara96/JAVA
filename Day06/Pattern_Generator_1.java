@@ -1,4 +1,4 @@
-package Day06;
+
 
 // inverted triangle pattern
 // *********

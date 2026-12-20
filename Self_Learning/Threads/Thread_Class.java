@@ -1,4 +1,4 @@
-package Self_Learning.Threads;
+package Threads;
 
 // Thread class ko extend kar rhe hai Inherit
 class MyThread extends Thread{

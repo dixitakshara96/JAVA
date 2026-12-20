@@ -1,4 +1,4 @@
-package Self_Learning.Linked_List;
+package Linked_List;
 import java.util.Scanner;
 
 // public class DoubleyLL {

@@ -1,4 +1,4 @@
-package Day06;
+
 
 public class Pattern_Generator {
     public static void main(String[] args){

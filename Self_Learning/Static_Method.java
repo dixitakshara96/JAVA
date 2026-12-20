@@ -1,4 +1,4 @@
-package Self_Learning;
+
 
 public class Static_Method {
 

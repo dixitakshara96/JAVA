@@ -1,4 +1,4 @@
-package Day06;
+
 
 // Parallelogram or inclined sqaure
 //      *****

@@ -1,4 +1,4 @@
-package Self_Learning.Interface;
+package Interface;
 
 // usually developer use this concept for making an app flexible. 
 // this concept is called loosely coupled.

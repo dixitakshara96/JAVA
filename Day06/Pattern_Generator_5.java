@@ -1,4 +1,4 @@
-package Day06;
+
 
 // Hollow inverted Pyramid
 // *********

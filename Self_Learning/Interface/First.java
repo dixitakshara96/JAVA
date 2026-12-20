@@ -1,4 +1,4 @@
-package Self_Learning.Interface;
+package Interface;
 
 interface A {
 

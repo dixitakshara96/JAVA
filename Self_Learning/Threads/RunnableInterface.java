@@ -1,4 +1,4 @@
-package Self_Learning.Threads;
+package Threads;
 
 class A implements Runnable {
     public void run() {

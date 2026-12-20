@@ -1,4 +1,4 @@
-package Self_Learning.Threads;
+package Threads;
 
 // implemented Runnable interface
 class MyThread implements Runnable{

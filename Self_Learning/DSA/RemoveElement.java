@@ -1,4 +1,4 @@
-package Self_Learning.DSA;
+package DSA;
 
 public class RemoveElement {
 

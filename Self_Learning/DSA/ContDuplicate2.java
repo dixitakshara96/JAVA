@@ -1,4 +1,4 @@
-package Self_Learning.DSA;
+package DSA;
 
 import java.util.HashMap;
 import java.util.Map;

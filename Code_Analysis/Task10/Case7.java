@@ -8,6 +8,8 @@ public class Case7 {
         if (a[mid] == t) return mid;
         if (a[mid] < t) search(a, mid + 1, hi, t);
         else search(a, lo, mid - 1, t);
+
+        return -1;
     }
     public static void main(String[] args) {
         int[] arr = {1, 3, 5, 7};

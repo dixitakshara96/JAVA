@@ -1,4 +1,4 @@
-package Self_Learning.Methods;
+package Methods;
 import java.util.Scanner;
 
 public class Swap_Magic {

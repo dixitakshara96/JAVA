@@ -1,4 +1,4 @@
-package Self_Learning.Methods;
+package Methods;
 
 public class Armstrong {
 

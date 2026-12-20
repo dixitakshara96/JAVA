@@ -1,4 +1,4 @@
-package Code_Analysis;
+package Code_Analysis.Task06;
 
 public class Case_5 {
 
