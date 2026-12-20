@@ -16,7 +16,10 @@ public class MethodThrows {
             display();
 
         }catch(ArithmeticException e) {
-            System.out.println(e.getMessage());
+            System.out.println(e.getMessage() + "\n");
+            System.out.println(e.toString() + "\n");
+            System.out.println(e.getStackTrace() + "\n");
+            e.printStackTrace();
         }
     }
     
