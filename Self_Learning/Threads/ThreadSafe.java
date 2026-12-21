@@ -36,9 +36,9 @@ public class ThreadSafe {
         t1.start();
         t2.start();
 
-        // we don't need this after writing synchronized keyword in method 
-        // t1.join();
-        // t2.join();
+        // we need this after writing synchronized keyword in method 
+        t1.join();
+        t2.join();
 
         System.out.println(c.count);
     }

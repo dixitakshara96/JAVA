@@ -1,5 +1,7 @@
 package Threads;
 
+import java.lang.Runnable;
+
 class A implements Runnable {
     public void run() {
         for (int i = 0 ; i < 45; i++) {
